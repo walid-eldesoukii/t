@@ -6,10 +6,16 @@
 }
 
 body {
-    background-image: url("Images/img3.jpg"); /* Dark purple background */
+    background-image: url("Images/img3.jpg"); /* اتأكد من المسار حسب مكان الصورة */
+    background-size: cover;          /* بيخلي الصورة تغطي كل مساحة الشاشة */
+    background-position: center;     /* بيخلي نص الصورة هو اللي في المركز */
+    background-repeat: no-repeat;    /* بيمنع تكرار الصورة */
+    background-attachment: fixed;    /* بيخلي الخلفية ثابتة وأنت بتتحرك في الصفحة */
+    
     display: flex;
     justify-content: center;
     padding-top: 50px;
+    height: max-content;
 }
 
 .main-container {
