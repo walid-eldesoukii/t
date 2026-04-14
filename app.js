@@ -23,18 +23,24 @@ function fillPage(){
     }
 }
 fillPage()
+document.getElementById("addButton").addEventListener("click", function() {
+    let taskTitle = prompt("Please Enter The Name Of The Task In The Bar :");
+    if (taskTitle !== null && taskTitle.trim() !== "") {
+        let now = new Date();
+        let dateString = now.toLocaleDateString();
+        
+        tasks.push({
+            "title": taskTitle,
+            "date": dateString,
+            "isDone": false
+        });
 
-document.getElementById("addButton").addEventListener("click",function(){
-    document.getElementById("tasks").innerHTML = ""
-    let taskTitle = prompt("Please Enter The Name Of The Task In The Bar :")
-    let now = new Date()
-    let dateString = now.toLocaleDateString()
-    tasks.push({"title" : taskTitle,
-                "date" : dateString,
-                "isDone" : false})
-    storeTasks()
-    fillPage()
-})
+        storeTasks();
+        fillPage();
+    } else if (taskTitle === "") {
+        alert("You Can't Add A Task Without A Title !");
+    }
+});
 function deleteTask(index){
     let task = tasks[index]
     let isConfirmed = confirm(`Are You Sure About Deleting The Task "${task.title}"`)

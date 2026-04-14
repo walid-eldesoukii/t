@@ -6,23 +6,25 @@
 }
 
 body {
-    background-image: url("Images/img3.jpg"); /* اتأكد من المسار حسب مكان الصورة */
-    background-size: cover;          /* بيخلي الصورة تغطي كل مساحة الشاشة */
-    background-position: center;     /* بيخلي نص الصورة هو اللي في المركز */
-    background-repeat: no-repeat;    /* بيمنع تكرار الصورة */
-    background-attachment: fixed;    /* بيخلي الخلفية ثابتة وأنت بتتحرك في الصفحة */
-    
+    background: url("Images/img3.jpg") no-repeat center center fixed;
+    /* background-size: cover; */
+    /* background-image: url("Images/img3.jpg"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     display: flex;
     justify-content: center;
     padding-top: 50px;
-    height: max-content;
+    min-height: 100vh;
 }
 
 .main-container {
     width: 600px;
     background-color: white;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    transition-duration: 0.3s
+    transition-duration: 0.3s;
+    height: fit-content;
 }
 
 /* Header */
